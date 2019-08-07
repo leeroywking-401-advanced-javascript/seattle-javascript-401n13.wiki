@@ -1,5 +1,26 @@
 ## Read
   * [Node Event Emitters Explained](https://medium.com/technoetics/node-js-event-emitter-explained-d4f7fd141a1a)
+```
+const EventEmitter = require('events');
+class MyEmitter extends EventEmitter {}
+const myEmitter = new MyEmitter();
+myEmitter.on('event', function(a, b) {
+  setImmediate(() => {
+    console.log('this happens asynchronously');
+  });
+  function cb(){
+    console.log('processed in next iteration',a,b);
+  }
+  process.nextTick(cb)
+  console.log('processed in first iteration',a,b);
+});
+myEmitter.emit('event', 'Technoetics', 'Club');/**
+ * Output of the above Program:
+ * processed in first iteration Technoetics Club
+ * processed in next iteration Technoetics Club
+ * this happens asynchronously
+ */
+```
   * [Event Driven Programming](https://alligator.io/nodejs/event-driven-programming/)
 
 ## Bookmark
