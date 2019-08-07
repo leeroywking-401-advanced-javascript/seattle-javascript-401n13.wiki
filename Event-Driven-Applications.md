@@ -38,4 +38,5 @@ chatRoomEvents.on('userJoined', userJoined);
 ## Bookmark
 
   * [Node Event Emitter](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
+    * wut
   * [Node docs: events](https://nodejs.org/api/events.html)
