@@ -40,3 +40,14 @@ chatRoomEvents.on('userJoined', userJoined);
   * [Node Event Emitter](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
     * wut
   * [Node docs: events](https://nodejs.org/api/events.html)
+```
+const EventEmitter = require('events');
+
+class MyEmitter extends EventEmitter {}
+
+const myEmitter = new MyEmitter();
+myEmitter.on('event', () => {
+  console.log('an event occurred!');
+});
+myEmitter.emit('event');
+```
