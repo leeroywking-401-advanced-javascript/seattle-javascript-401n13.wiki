@@ -1,5 +1,23 @@
 ## Read
+
   * [Node Event Emitters Explained](https://medium.com/technoetics/node-js-event-emitter-explained-d4f7fd141a1a)
+    * synch call to event
+```
+const EventEmitter = require('events');
+class MyEmitter extends EventEmitter {}
+const myEmitter = new MyEmitter();
+myEmitter.on('event', function(a, b) {
+  console.log(a, b, this);
+  // Prints:
+  //   Technoetics Club MyEmitter {
+  //     domain: null,
+  //     _events: { event: [Function] },
+  //     _eventsCount: 1,
+  //     _maxListeners: undefined }
+});
+myEmitter.emit('event','Technoetics', 'Club');
+```
+    * async call 
 ```
 const EventEmitter = require('events');
 class MyEmitter extends EventEmitter {}
@@ -22,32 +40,11 @@ myEmitter.emit('event', 'Technoetics', 'Club');/**
  */
 ```
   * [Event Driven Programming](https://alligator.io/nodejs/event-driven-programming/)
-```
-const EventEmitter = require('events').EventEmitter;
-const chatRoomEvents = new EventEmitter;
-
-function userJoined(username){
-  // Assuming we already have a function to alert all users.
-  alertAllUsers('User ' + username + ' has joined the chat.');
-}
-
-// Run the userJoined function when a 'userJoined' event is triggered.
-chatRoomEvents.on('userJoined', userJoined);
-```
-
+    * definition: 
+      * Event-Driven Programming is a logical pattern that we can choose to confine our programming within to avoid issues of complexity and collision. In this article we’re going to go over how Event-Driven Programming works and how we can make the best use of it in our Node.js projects.
+    * note
+      * EventEmitter2 and EventEmitter3 which promise a faster performance than the native EventEmitter.
 ## Bookmark
 
   * [Node Event Emitter](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
-    * wut
   * [Node docs: events](https://nodejs.org/api/events.html)
-```
-const EventEmitter = require('events');
-
-class MyEmitter extends EventEmitter {}
-
-const myEmitter = new MyEmitter();
-myEmitter.on('event', () => {
-  console.log('an event occurred!');
-});
-myEmitter.emit('event');
-```
