@@ -13,7 +13,7 @@ Using browser developer tools, developers can inspect the WebSocket handshake as
   * Socket.IO is quite popular, it is used by Microsoft Office, Yammer, Zendesk, Trello, and numerous other organizations to build robust real-time systems. It one of the most powerful JavaScript frameworks on GitHub, and most depended-upon NPM (Node Package Manager) module. Socket.IO also has a huge community, which means finding help is quite easy.
 
 * [Socket.io vs Web Sockets](https://www.educba.com/websocket-vs-socket-io/)
-
+![img](https://raw.githubusercontent.com/leeroywking-401-advanced-javascript/seattle-javascript-401n13/master/WebSockets-vs-Socket-1.jpg)
 ### Skim
 * [Getting Started](https://socket.io/docs/)
 
