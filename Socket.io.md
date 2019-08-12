@@ -6,6 +6,12 @@
 
 Using browser developer tools, developers can inspect the WebSocket handshake as well as the WebSocket frames.[6] 
 * [Socket.io Tutorial](https://www.tutorialspoint.com/socket.io/)
+  * Writing a real-time application with popular web applications stacks like LAMP (PHP) has traditionally been very hard. It involves polling the server for changes, keeping track of timestamps, and it is a lot slower than it should be.
+
+  * Sockets have traditionally been the solution around which most real-time systems are architected, providing a bi-directional communication channel between a client and a server. This means that the server can push messages to clients. Whenever an event occurs, the idea is that the server will get it and push it to the concerned connected clients.
+
+  * Socket.IO is quite popular, it is used by Microsoft Office, Yammer, Zendesk, Trello, and numerous other organizations to build robust real-time systems. It one of the most powerful JavaScript frameworks on GitHub, and most depended-upon NPM (Node Package Manager) module. Socket.IO also has a huge community, which means finding help is quite easy.
+
 * [Socket.io vs Web Sockets](https://www.educba.com/websocket-vs-socket-io/)
 
 ### Skim
