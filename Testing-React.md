@@ -2,6 +2,45 @@
 ## Read
 
 ### [Static Rendering](https://airbnb.io/enzyme/docs/api/render.html)
+```
+Example Usage
+
+import React from 'react';
+import { render } from 'enzyme';
+import PropTypes from 'prop-types';
+
+describe('<Foo />', () => {
+  it('renders three `.foo-bar`s', () => {
+    const wrapper = render(<Foo />);
+    expect(wrapper.find('.foo-bar')).to.have.lengthOf(3);
+  });
+
+  it('rendered the title', () => {
+    const wrapper = render(<Foo title="unique" />);
+    expect(wrapper.text()).to.contain('unique');
+  });
+
+  it('renders a div', () => {
+    const wrapper = render(<div className="myClass" />);
+    expect(wrapper.html()).to.contain('div');
+  });
+
+  it('can pass in context', () => {
+    function SimpleComponent(props, context) {
+      const { name } = context;
+      return <div>{name}</div>;
+    }
+    SimpleComponent.contextTypes = {
+      name: PropTypes.string,
+    };
+
+    const context = { name: 'foo' };
+    const wrapper = render(<SimpleComponent />, { context });
+    expect(wrapper.text()).to.equal('foo');
+  });
+});
+
+```
 ### [Shallow Rendering](https://airbnb.io/enzyme/docs/api/shallow.html)
 ### [Full DOM rendering](https://airbnb.io/enzyme/docs/api/mount.html)
 ### [Snapshot rendering](https://jestjs.io/docs/en/snapshot-testing)
