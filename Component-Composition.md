@@ -3,8 +3,27 @@ Read
     * [fancy lifecycle image](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
     * 
   * [props.children](https://codeburst.io/a-quick-intro-to-reacts-props-children-cb3d2fce4891)
-    * 
-    * 
+ ```javascript
+const Picture = (props) => {
+  return (
+    <div>
+      <img src={props.src}/>
+      {props.children}
+    </div>
+  )
+}
+```
+```javascript
+//App.jsrender () {
+  return (
+    <div className='container'>
+      <Picture key={picture.id} src={picture.src}>
+          //what is placed here is passed as props.children  
+      </Picture>
+    </div>
+  )
+}
+```
   * [browser router tutorial](https://blog.pshrmn.com/simple-react-router-v4-tutorial/)
     * 
     * 
