@@ -25,8 +25,8 @@ const Picture = (props) => {
 }
 ```
   * [browser router tutorial](https://blog.pshrmn.com/simple-react-router-v4-tutorial/)
-    * 
-    * 
+    * this is all a lot to read on my own
+
 
 Skim
   * [composition vs inheritance](https://reactjs.org/docs/composition-vs-inheritance.html)
