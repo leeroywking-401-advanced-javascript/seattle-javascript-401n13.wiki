@@ -8,6 +8,7 @@
 ## Watch
   * [Making sense of react hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
   * [better link](https://dev.to/dan_abramov/making-sense-of-react-hooks-2eib)
+  * [best link](https://www.youtube.com/watch?v=dpw9EHDh2bM&feature=youtu.be)
   * holy heck this video is an hour and half long
   * knitting circle (dope)
   * react is more popular than renewable energy or orange juice
